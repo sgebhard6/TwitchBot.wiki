@@ -1,1 +1,1 @@
-walkthrough
+![](https://github.com/sgebhard6/TwitchBot/blob/WikiImages/Images/connectScreen.PNG)
