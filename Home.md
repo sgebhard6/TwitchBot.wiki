@@ -4,4 +4,4 @@
 
 ## Please report any bugs, issues, or suggestions [here](https://github.com/sgebhard6/TwitchBot/issues).
 
-## Get started.
+## [Get started](https://github.com/sgebhard6/TwitchBot/wiki/Interface-Walkthrough).
